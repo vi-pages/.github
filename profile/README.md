@@ -7,7 +7,7 @@
 <!-- SITES:START -->
 | 사이트 | 설명 | 분류 | 최근 갱신 | 레포 |
 |---|---|---|---|---|
-| [reels-live-notes](https://vi-pages.github.io/reels-live-notes/) | 릴스 라이브 학습 노트 | - | 2026-12-10 | [보기](https://github.com/vi-pages/reels-live-notes) |
+| [reels-live-notes](https://vi-pages.github.io/reels-live-notes/) | 릴스 라이브 학습 노트 | notes | 2026-12-10 | [보기](https://github.com/vi-pages/reels-live-notes) |
 <!-- SITES:END -->
 
 > 목록은 매일 자동으로 갱신됩니다. Pages가 켜진 공개 레포만 나오며, 최근 갱신 순으로 정렬됩니다.
