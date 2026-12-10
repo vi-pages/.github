@@ -1,0 +1,30 @@
+name: Update site list
+
+on:
+  schedule:
+    - cron: "0 21 * * *"   # 매일 06:00 KST
+  workflow_dispatch:
+  push:
+    paths:
+      - scripts/update_sites.py
+      - .github/workflows/update-sites.yml
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Regenerate profile/README.md
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/update_sites.py
+      - name: Commit if changed
+        run: |
+          if git diff --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Update site list"
+          git push
